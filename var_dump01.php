@@ -17,6 +17,18 @@ $nt = null;
     <title>Document</title>
 </head>
 
+
+<h2>
+    <a href="/">home</a>
+</h2>
+
+
+
+<hr>
+
+
+
+
 <body>
     <?php
    echo var_dump($num01).'<br>';

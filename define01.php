@@ -8,6 +8,16 @@
 </head>
 
 <body>
+    <h2>
+        <a href="/">home</a>
+    </h2>
+
+
+
+    <hr>
+
+
+
     <?php
 define('__index__', true);
 
